@@ -32,7 +32,6 @@ Opción 3: Salir del programa
 
 ## Capturas de pantalla
 ### Procesos en ejecución y en cola de espera
-![Simulador en ejecución](captura%20simulador%20en%20proceso.jpeg)
-
+![Simulador en ejecución](simulador%20en%20proceso.jpeg)
 ### Estado de la memoria RAM
 La barra de RAM en la parte superior de la pantalla muestra en tiempo real cuánta memoria está en uso (en verde, amarillo o rojo según el porcentaje) y cuánta sigue disponible.
